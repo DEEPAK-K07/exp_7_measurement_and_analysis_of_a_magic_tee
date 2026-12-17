@@ -67,7 +67,9 @@ A magic tee is normally characterised by two quantities:
 
 ## Observation (Measurement of isolation between E and H arms)
 
-*(Include your own table relevant to the experiment.)*
+
+<img width="1600" height="1526" alt="image" src="https://github.com/user-attachments/assets/26bc9615-33c4-4de8-b275-fdbf3e901900" />
+
 
 ## Precautions
 
@@ -77,4 +79,4 @@ A magic tee is normally characterised by two quantities:
 
 ## Conclusion
 
-*(Write your own.)*
+The Magic Tee was studied successfully and its working principle was understood. It combines the properties of E-plane and H-plane tees and provides isolation between the two input arms. The experiment demonstrates the use of Magic Tee as a microwave power divider/combiner and for signal isolation and impedance matching in microwave systems.
